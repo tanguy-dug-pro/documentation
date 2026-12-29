@@ -2,7 +2,7 @@
 layout: home
 ---
 
-# L'ère Numérique : Réflexions & Analyses
+# L'ère Numérique : Réflexions et Analyses
 
 Ici, je décrypte les technologies qui façonnent notre quotidien : de l'intelligence artificielle à la cybersécurité, en passant par les enjeux de la souveraineté numérique et de la transformation digitale.
 
@@ -10,5 +10,3 @@ Ici, je décrypte les technologies qui façonnent notre quotidien : de l'intelli
 - **Analyses de fond** sur les tendances technologiques.
 - **Veille stratégique** sur les nouveaux outils et infrastructures.
 - **Opinions** sur l'impact du numérique sur la société.
-
-*Explorez les articles pour comprendre les mécanismes de demain.*
