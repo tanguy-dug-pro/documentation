@@ -2,7 +2,7 @@
 layout: home
 ---
 
-# L'Ère Numérique : Réflexions & Analyses
+# L'ère Numérique : Réflexions & Analyses
 
 Bienvenue sur mon espace dédié aux enjeux du monde numérique. 
 
