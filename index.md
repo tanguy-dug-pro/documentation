@@ -1,3 +1,7 @@
+---
+layout: home
+---
+
 # Bienvenue sur mon blog !
 
 Ceci est mon tout premier article sur mon blog hébergé avec GitHub Pages.
